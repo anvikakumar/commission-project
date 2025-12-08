@@ -11,7 +11,7 @@ die("Connection failed: " . $conn->connect_error);
 }
 
 
-$commission_rate = 0.10;
+$commission_rate = 0.110;
 $result = $conn->query("SELECT id, name FROM users");
 
 
