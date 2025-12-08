@@ -25,11 +25,11 @@ $total_sales = $row['total_sales'];
 
 
 if ($total_sales > 0) {
-$commission = $total_sales * $commission_rate;
+$commission = $total_sales * $commission_rates;
 $stmt = $conn->prepare("INSERT INTO commission (user_id, commission_amount) VALUES (?, ?)");
-$stmt->bind_param("id", $user_id, $commission);
+$stmt->bind_param("id", $user_id, $commissions);
 $stmt->execute();
-echo "Commission calculated for User ID $user_id: $commission\n";
+echo "Commission calculated for User ID $user_id: $commissions\n";
 }
 }
 
